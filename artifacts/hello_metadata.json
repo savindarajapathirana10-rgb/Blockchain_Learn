@@ -1,0 +1,59 @@
+{
+	"compiler": {
+		"version": "0.8.31+commit.fd3a2265"
+	},
+	"language": "Solidity",
+	"output": {
+		"abi": [
+			{
+				"inputs": [],
+				"name": "hellokey",
+				"outputs": [
+					{
+						"internalType": "string",
+						"name": "",
+						"type": "string"
+					}
+				],
+				"stateMutability": "view",
+				"type": "function"
+			}
+		],
+		"devdoc": {
+			"kind": "dev",
+			"methods": {},
+			"version": 1
+		},
+		"userdoc": {
+			"kind": "user",
+			"methods": {},
+			"version": 1
+		}
+	},
+	"settings": {
+		"compilationTarget": {
+			".git/hello.sol": "hello"
+		},
+		"evmVersion": "osaka",
+		"libraries": {},
+		"metadata": {
+			"bytecodeHash": "ipfs"
+		},
+		"optimizer": {
+			"enabled": false,
+			"runs": 200
+		},
+		"remappings": []
+	},
+	"sources": {
+		".git/hello.sol": {
+			"keccak256": "0xf26b0355616e7361a946aeefa7285b0f25ee0775b04b80be2d7a25c5ea6e5cbb",
+			"license": "MIT",
+			"urls": [
+				"bzz-raw://a1492b3900e0739c67fdf569329f013f8982e46a06cc7521dce5ae251b8095a3",
+				"dweb:/ipfs/QmWnirWf6tiRWuDQVgVJWoXAR6Py7BQ6N26UUCEEsKR8o6"
+			]
+		}
+	},
+	"version": 1
+}
